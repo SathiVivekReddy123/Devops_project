@@ -1,21 +1,4 @@
-<<<<<<< HEAD
-body {
-    background-color: lightblue;
-    text-align: center;
-    font-family: Arial;
-}
-
-h1 {
-    color: darkblue;
-}
-
-button {
-    padding: 10px;
-    background-color: green;
-    color: white;
-}
-=======
-:root { --ink:#172554; --paper:#f4f7fb; --card:#fff; --main:#0f766e; --branch:#d97706; --line:#d5deec; }
+:root { --ink:#172554; --paper:#f4f7fb; --card:#fff; --main:#0f5576; --branch:#d97706; --line:#d5deec; }
 * { box-sizing: border-box; margin: 0; }
 body { font-family: "Segoe UI", system-ui, sans-serif; background: var(--paper); color: var(--ink); line-height: 1.6; }
 header { background: var(--ink); color: #fff; padding: 3rem max(1.25rem, calc(50% - 26rem)); }
@@ -33,4 +16,3 @@ meter { width: 6rem; }
 .graph .branch::after { left: 36px; background: var(--branch); }
 code { display: inline-block; margin-right: .5rem; padding: .1rem .4rem; background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
 #2563eb
->>>>>>> origin/master
